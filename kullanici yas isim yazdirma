@@ -1,0 +1,8 @@
+klavyeden isim
+klavyeden yas
+---> senin ismin digorlu yaşın 20 dir
+echo "ismini yaz"
+read ad
+echo "yaşını gir"
+read yas
+echo "senin ismin &ad yaşın &yas
